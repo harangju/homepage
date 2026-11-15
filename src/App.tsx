@@ -74,19 +74,15 @@ function Home() {
         </p>
 
         <p className="mb-6">
-          I'm an assistant professor at <a href="https://carey.jhu.edu/faculty/harang-ju-phd/" className="link">Johns Hopkins</a> where I co-direct the <a href="https://cdhai.carey.jhu.edu/ai-agent-lab/" className="link">AI Agent Lab</a>.
+          I'm an assistant professor at <a href="https://carey.jhu.edu/faculty/harang-ju-phd/" className="link">Johns Hopkins</a> where I study and design how people and agents work together.
         </p>
 
         <p className="mb-6">
-          I study and design how people and agents work together.
+          Alongside research, I built <a href="https://plainpad.app" className="link">Plainpad</a>, <a href="https://docs.pairium.ai/pairit/" className="link">Pairit</a>, and Kinsy (Carey's agent platform).
         </p>
 
         <p className="mb-6">
-          Previously, I completed my postdoc at <a href="https://ide.mit.edu" className="link">MIT</a> and PhD at <a href="https://www.upenn.edu/" className="link">UPenn</a>.
-        </p>
-
-        <p className="mb-6">
-          Outside of work, I enjoy taking <a href="https://www.instagram.com/harangju/" className="link">photos</a>.
+          Previously, I completed my postdoc at <a href="https://ide.mit.edu/role/digital-fellows/" className="link">MIT</a> and PhD at <a href="https://www.upenn.edu/" className="link">UPenn</a>.
         </p>
       </div>
     </main>
