@@ -74,7 +74,7 @@ function Home() {
         </p>
 
         <p className="mb-6">
-          I'm an assistant professor at <a href="https://carey.jhu.edu/faculty/harang-ju-phd/" className="link">Johns Hopkins</a> where I study and design how people and agents work together.
+          I'm an assistant professor at <a href="https://carey.jhu.edu/faculty/harang-ju-phd/" className="link">Johns Hopkins</a> where I study human, machine, and collective intelligence.
         </p>
 
         <p className="mb-6">
@@ -82,7 +82,7 @@ function Home() {
         </p>
 
         <p className="mb-6">
-          Previously, I completed my postdoc at <a href="https://ide.mit.edu/role/digital-fellows/" className="link">MIT</a> and PhD at <a href="https://www.upenn.edu/" className="link">UPenn</a>.
+          Previously, I was a postdoc at <a href="https://ide.mit.edu/role/digital-fellows/" className="link">MIT</a> and PhD at <a href="https://www.upenn.edu/" className="link">UPenn</a>.
         </p>
       </div>
     </main>
